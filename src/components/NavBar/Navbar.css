@@ -49,11 +49,16 @@
   font-size: 0.9rem;
   text-transform: uppercase;
   font-weight: 500;
-  transition: color 0.2s;
+  transition: color 0.3s ease, transform 0.3s ease;
 }
 
 .nav-link:hover {
   color: #FFC107;
+  transform: translateY(-2px);
+}
+
+.nav-link:active {
+  transform: translateY(0px);
 }
 
 .download-btn {
@@ -65,12 +70,17 @@
   cursor: pointer;
   color: black;
   font-size: 0.9rem;
-  transition: transform 0.2s, background-color 0.2s;
+  transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .download-btn:hover {
   background-color: #ffca2c;
   transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 193, 7, 0.3);
+}
+
+.download-btn:active {
+  transform: scale(0.98);
 }
 
 @media (max-width: 768px) {

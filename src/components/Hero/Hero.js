@@ -5,7 +5,9 @@ import phoneImage from '../../assets/resonate_app.png';
 
 const Hero = () => {
   return (
-    <section className="hero">
+
+    <section className="hero" id="Home">
+
       <div className="hero-container">
         <div className="hero-image">
           <img src={phoneImage} alt="Resonate App on Phone" />

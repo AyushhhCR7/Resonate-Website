@@ -104,22 +104,38 @@
   cursor: pointer;
   font-size: 1rem;
   border: none;
-  transition: transform 0.2s;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
   width: 100%;
 }
 
 .btn:hover {
-  transform: scale(1.02);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.btn:active {
+  transform: translateY(-1px);
 }
 
 .btn-primary {
   background-color: #FFC107;
   color: black;
+  box-shadow: 0 4px 15px rgba(255, 193, 7, 0.2);
+}
+
+.btn-primary:hover {
+  background-color: #ffca2c;
+  box-shadow: 0 8px 25px rgba(255, 193, 7, 0.3);
 }
 
 .btn-secondary {
   background-color: #1a1a1a;
   color: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-secondary:hover {
+  background-color: #333;
 }
 
 .hero-description-container {

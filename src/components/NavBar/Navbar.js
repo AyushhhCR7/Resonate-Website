@@ -32,6 +32,14 @@ const Navbar = () => {
         </button> 
 
         <div className={`navbar-links ${open ? 'open' : ''}`}>
+         
+          <a
+            href="#Home"
+            className="nav-link"
+            onClick={handleLinkClick}
+          >
+            Home
+          </a>
           <a
             href="#features"
             className="nav-link"
@@ -39,14 +47,9 @@ const Navbar = () => {
           >
             Features
           </a>
-
-          <a
-            href="#techstack"
-            className="nav-link"
-            onClick={handleLinkClick}
-          >
-            Tech Stack
-          </a>
+          
+         
+          
 
           <a
             href="#about"
