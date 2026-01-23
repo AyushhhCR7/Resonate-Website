@@ -33,7 +33,7 @@ const featuresData = [
 
 const Features = () => {
   return (
-    <section className="features">
+    <section className="features" id="features">
       {featuresData.map((feature) => (
         <div key={feature.id} className={`feature-item ${feature.align === 'right' ? 'reverse' : ''}`}>
           <div className="feature-image">

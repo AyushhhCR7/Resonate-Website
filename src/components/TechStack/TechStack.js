@@ -5,7 +5,7 @@ import appwriteLogo from '../../assets/Appwrite svg.png';
 
 const TechStack = () => {
   return (
-    <section className="tech-stack-container">
+    <section className="tech-stack-container" id="techstack">
         <div className="tech-stack">
         <h2>TECH STACK</h2>
         <div className="tech-logos">
