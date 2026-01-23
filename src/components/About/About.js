@@ -8,7 +8,7 @@ import { SiGitlab } from 'react-icons/si';
 
 const About = () => {
   return (
-    <section className="about">
+    <section className="about" id="about">
       <div className="about-container">
         <div className="about-logo">
           <img src={aossieLogo} alt="AOSSIE Logo" />

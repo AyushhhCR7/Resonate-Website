@@ -33,6 +33,30 @@ const Navbar = () => {
 
         <div className={`navbar-links ${open ? 'open' : ''}`}>
           <a
+            href="#features"
+            className="nav-link"
+            onClick={handleLinkClick}
+          >
+            Features
+          </a>
+
+          <a
+            href="#techstack"
+            className="nav-link"
+            onClick={handleLinkClick}
+          >
+            Tech Stack
+          </a>
+
+          <a
+            href="#about"
+            className="nav-link"
+            onClick={handleLinkClick}
+          >
+            About
+          </a>
+
+          <a
             href="https://aossie.org"
             target="_blank"
             rel="noopener noreferrer"
